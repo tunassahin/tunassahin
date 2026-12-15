@@ -5,15 +5,37 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 
 ### 🔧 What I work on
 
-- **Engineering simulation** — CFD and mechanical-analysis problems, solved from first principles and validated against published benchmarks
+- **Engineering simulation** — CFD and finite element analysis, built from first principles and validated against published benchmarks
 - **AI training & evaluation** — designing and reviewing engineering-focused RL benchmark tasks for frontier AI models (CFD, mechanics, numerical methods)
 - **Design → manufacturing** — SolidWorks modelling, CNC machining and FDM 3D printing; I run a small business selling printed parts and STL models
 - **Robotics** — four competition programs in high school (FRC, VEX, FLL, Robotex)
+
+### 💼 Experience
+
+**AI Training — Reviewer** · *Mercor* · 2026 – present<br>
+Started as a writer of expert-level engineering tasks and rubrics for training and evaluating frontier AI models; promoted to **reviewer** with trusted status — auditing other experts' tasks for correctness, ambiguity, difficulty and grading robustness.
+
+**Mechanical Engineering Expert — Multimodal AI Evaluation** · *AfterQuery* · 2026 – present<br>
+Image-grounded evaluation of AI agents: deliberately corrupting engineering reference images and assessing whether the agent can diagnose and repair them, then solve the question from the visual reference instead of from memorised patterns. *(Open example of the method: [engineering-ai-evals](https://github.com/tunassahin/engineering-ai-evals).)*
+
+**RL Benchmark Task Author** · *Labelbox / Alignerr* · Jul – Aug 2026<br>
+Built CFD-based reinforcement-learning benchmark environments with automated, reference-data graders and CI validation gates.
+
+**Design & Manufacturing** · *Family workshop* · ongoing<br>
+Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for real customers. Running my own 3D-printed parts & STL shop since Feb 2026.
+
+### 🎓 Certifications
+
+- **Mercor** — Introduction to Agents · Mastering Model Mechanics · Building Better AI with Human Expertise · Shaping Safe and Aligned AI
+- **Anthropic Academy** — Claude 101 · Claude Code 101 · AI Fluency: Framework & Foundations
+- **Hugging Face** — AI Agents Course (Unit 1: Fundamentals of Agents) · LLM Course (Ch. 1 Fundamentals of LLMs, Ch. 3 Fine-tuning Language Models)
 
 ### 📌 Featured projects
 
 | Project | What it shows |
 |---|---|
+| [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure |
+| [**beam-fem**](https://github.com/tunassahin/beam-fem) | 1D finite element solver (Hermite beam elements) verified against closed-form solutions for 7 load/support cases |
 | [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver (projection method) validated against Ghia et al. (1982) — within 0.017 U on a 65×65 grid |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
 | [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that quotes a 3D print straight from an STL — mesh volume, filament mass, time and price |
