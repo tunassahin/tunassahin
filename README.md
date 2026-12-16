@@ -39,6 +39,7 @@ Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for rea
 | [**heat-sink-cfd**](https://github.com/tunassahin/heat-sink-cfd) | CFD design study: optimum fin spacing for plate-fin heat sinks from a validated developing-flow solver (f·Re = 96, Nu = 7.54) |
 | [**cylinder-vortex-shedding**](https://github.com/tunassahin/cylinder-vortex-shedding) | Lattice Boltzmann CFD (D2Q9, numba) for unsteady flow past a cylinder — Strouhal number inside the Schäfer & Turek (1996) benchmark range |
 | [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver (projection method) validated against Ghia et al. (1982) — within 0.017 U on a 65×65 grid |
+| [**mechcalc**](https://github.com/tunassahin/mechcalc) 📱 | Pocket machine-design app for iPhone — installable, works offline: bolt torque, shaft diameter, beam deflection, heat-sink fin spacing. [Open it →](https://tunasahin.com/mechcalc/) |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
 | [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that quotes a 3D print straight from an STL — mesh volume, filament mass, time and price |
 
