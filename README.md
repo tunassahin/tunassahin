@@ -36,6 +36,7 @@ Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for rea
 |---|---|
 | [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure |
 | [**beam-fem**](https://github.com/tunassahin/beam-fem) | 1D finite element solver (Hermite beam elements) verified against closed-form solutions for 7 load/support cases |
+| [**heat-sink-cfd**](https://github.com/tunassahin/heat-sink-cfd) | CFD design study: optimum fin spacing for plate-fin heat sinks from a validated developing-flow solver (f·Re = 96, Nu = 7.54) |
 | [**cylinder-vortex-shedding**](https://github.com/tunassahin/cylinder-vortex-shedding) | Lattice Boltzmann CFD (D2Q9, numba) for unsteady flow past a cylinder — Strouhal number inside the Schäfer & Turek (1996) benchmark range |
 | [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver (projection method) validated against Ghia et al. (1982) — within 0.017 U on a 65×65 grid |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
