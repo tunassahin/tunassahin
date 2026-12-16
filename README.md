@@ -36,6 +36,7 @@ Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for rea
 |---|---|
 | [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure |
 | [**natural-convection-cavity**](https://github.com/tunassahin/natural-convection-cavity) | Buoyancy-driven CFD from scratch (Navier–Stokes + energy, staggered grid, exact DCT pressure solve), validated against de Vahl Davis (1983) and Le Quéré (1991) up to Ra = 10⁷ — second-order grid convergence, extrapolated Nu within 0.04 % |
+| [**printed-beam-topology**](https://github.com/tunassahin/printed-beam-topology) | Predict → print → test: four equal-mass beams (solid, Vierendeel, Warren truss, SIMP topology-optimised) analysed with a from-scratch Q4 FEM, 3D printed and tested in three-point bending |
 | [**beam-fem**](https://github.com/tunassahin/beam-fem) | 1D finite element solver (Hermite beam elements) verified against closed-form solutions for 7 load/support cases |
 | [**heat-sink-cfd**](https://github.com/tunassahin/heat-sink-cfd) | CFD design study: optimum fin spacing for plate-fin heat sinks from a validated developing-flow solver (f·Re = 96, Nu = 7.54) |
 | [**cylinder-vortex-shedding**](https://github.com/tunassahin/cylinder-vortex-shedding) | Lattice Boltzmann CFD (D2Q9, numba) for unsteady flow past a cylinder — Strouhal number inside the Schäfer & Turek (1996) benchmark range |
