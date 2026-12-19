@@ -65,6 +65,7 @@ Freelance CAD / engineering work, simulation and technical-writing projects, and
 
 ### ✍️ Latest writing
 
+- [16.6 mm or 25.9 mm? Why a shaft needs fatigue design](https://tunasahin.com/blog/2026/12/why-the-shaft-needs-to-be-thicker/)
 - [One set of formulas, three places: building MechCalc](https://tunasahin.com/blog/2026/12/mechcalc-one-set-of-formulas/)
 - [Lift is easy, drag is hard: an airfoil code from scratch](https://tunasahin.com/blog/2026/12/airfoil-panel-method/)
 - [How far apart should heat-sink fins be?](https://tunasahin.com/blog/2026/12/heat-sink-fin-spacing/)
