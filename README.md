@@ -7,7 +7,7 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 
 - **Engineering simulation** — CFD and finite element analysis, built from first principles and validated against published benchmarks
 - **AI training & evaluation** — designing and reviewing engineering-focused RL benchmark tasks for frontier AI models (CFD, mechanics, numerical methods)
-- **Design → manufacturing** — SolidWorks modelling, CNC machining and FDM 3D printing; I run a small business selling printed parts and STL models
+- **Design → manufacturing** — SolidWorks modelling, CNC machining and FDM 3D printing; I also design and print my own parts and STL models
 - **Robotics** — four competition programs in high school (FRC, VEX, FLL, Robotex)
 
 ### 💼 Experience
@@ -22,7 +22,13 @@ Image-grounded evaluation of AI agents: deliberately corrupting engineering refe
 Built CFD-based reinforcement-learning benchmark environments with automated, reference-data graders and CI validation gates.
 
 **Design & Manufacturing** · *Family workshop* · ongoing<br>
-Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for real customers. Running my own 3D-printed parts & STL shop since Feb 2026.
+Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing.
+
+**Freelance CAD & Engineering** · *Self-employed, Italy* · Dec 2026 – present<br>
+Available as a registered freelancer in Italy for CAD modelling, technical drawings and engineering calculations.
+
+**3D Design & Printing** · *Own projects* · Feb 2026 – present<br>
+Designing and printing my own parts and STL models — from CAD to slicing, print settings and testing.
 
 ### 🎓 Certifications
 
@@ -35,6 +41,7 @@ Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing for rea
 | Project | What it shows |
 |---|---|
 | [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure |
+| [**airfoil-panel-method**](https://github.com/tunassahin/airfoil-panel-method) | 2D airfoil aerodynamics from scratch: linear vortex panel method + integral boundary layer (Thwaites, Michel, Head, Squire–Young). Lift within 0.02 % of an exact Kármán–Trefftz solution; NACA 0012 drag within 7 % of wind-tunnel data |
 | [**natural-convection-cavity**](https://github.com/tunassahin/natural-convection-cavity) | Buoyancy-driven CFD from scratch (Navier–Stokes + energy, staggered grid, exact DCT pressure solve), validated against de Vahl Davis (1983) and Le Quéré (1991) up to Ra = 10⁷ — second-order grid convergence, extrapolated Nu within 0.04 % |
 | [**printed-beam-topology**](https://github.com/tunassahin/printed-beam-topology) | Predict → print → test: four equal-mass beams (solid, Vierendeel, Warren truss, SIMP topology-optimised) analysed with a from-scratch Q4 FEM, 3D printed and tested in three-point bending |
 | [**beam-fem**](https://github.com/tunassahin/beam-fem) | 1D finite element solver (Hermite beam elements) verified against closed-form solutions for 7 load/support cases |
