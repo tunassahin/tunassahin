@@ -3,6 +3,8 @@
 **Mechanical engineering student at Politecnico di Torino**, also studying **Business Management at Università di Torino**.
 I'm a hands-on engineer: I've spent years turning designs into real parts — CAD to CNC and 3D printing in our family workshop, robots for FRC / VEX / FLL / Robotex, and now engineering simulation and evaluation tasks for AI training.
 
+🌐 [tunasahin.com](https://tunasahin.com) · 🧰 [Work with me](https://tunasahin.com/work-with-me/) · ✍️ [Blog](https://tunasahin.com/blog/) · 📱 [MechCalc](https://tunasahin.com/mechcalc/)
+
 ### 🔧 What I work on
 
 - **Engineering simulation** — CFD and finite element analysis, built from first principles and validated against published benchmarks
@@ -25,7 +27,7 @@ Built CFD-based reinforcement-learning benchmark environments with automated, re
 Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing.
 
 **Freelance CAD & Engineering** · *Self-employed, Italy* · Dec 2026 – present<br>
-Available as a registered freelancer in Italy for CAD modelling, technical drawings and engineering calculations.
+Available as a registered freelancer in Italy for CAD modelling, technical drawings and engineering calculations. [What I can help with →](https://tunasahin.com/work-with-me/)
 
 **3D Design & Printing** · *Own projects* · Feb 2026 – present<br>
 Designing and printing my own parts and STL models — from CAD to slicing, print settings and testing.
@@ -54,8 +56,14 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 
 ### 🛠️ Toolbox
 
-`SolidWorks` · `MATLAB` · `Python (NumPy, Matplotlib, pytest)` · `Git & GitHub Actions` · `CNC` · `FDM 3D printing`
+`SolidWorks` · `Fusion 360` · `MATLAB` · `Python (NumPy, numba, Matplotlib, pytest)` · `OpenFOAM` · `Swift / SwiftUI` · `Git & GitHub Actions` · `CNC` · `FDM 3D printing`
 
 ### 📫 Open to
 
-Freelance CAD / engineering work, simulation and technical-writing projects, and AI-training roles that need real engineering judgement.
+Freelance CAD / engineering work, simulation and technical-writing projects, and AI-training roles that need real engineering judgement. See [what I can help with](https://tunasahin.com/work-with-me/) or email **contact@tunasahin.com**.
+
+### ✍️ Latest writing
+
+- [One set of formulas, three places: building MechCalc](https://tunasahin.com/blog/2026/12/mechcalc-one-set-of-formulas/)
+- [Lift is easy, drag is hard: an airfoil code from scratch](https://tunasahin.com/blog/2026/12/airfoil-panel-method/)
+- [How far apart should heat-sink fins be?](https://tunasahin.com/blog/2026/12/heat-sink-fin-spacing/)
