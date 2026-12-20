@@ -5,7 +5,7 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 
 🌐 [tunasahin.com](https://tunasahin.com) · 🧰 [Work with me](https://tunasahin.com/work-with-me/) · ✍️ [Blog](https://tunasahin.com/blog/) · 📱 [MechCalc](https://tunasahin.com/mechcalc/)
 
-🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/). Each one runs the project's own code, checked against the Python version.
+🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/) · [DXF check](https://tunasahin.com/projects/dxf-check/). Each one runs the project's own code, checked against the Python version.
 
 ### 🔧 What I work on
 
@@ -57,7 +57,8 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 | [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver (projection method) validated against Ghia et al. (1982) — within 0.017 U on a 65×65 grid |
 | [**mechcalc**](https://github.com/tunassahin/mechcalc) 📱 | Machine-design calculator as a native SwiftUI iPhone app (submitted to the App Store) and an offline web app: bolt torque, shaft diameter, beam deflection, heat-sink fin spacing. [Open the web version →](https://tunasahin.com/mechcalc/) |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
-| [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that quotes a 3D print straight from an STL — mesh volume, filament mass, time and price |
+| [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that estimates an FDM print straight from an STL — mesh volume, filament mass and print time |
+| [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. Own DXF reader, exact arc geometry, 25 tests |
 
 ### 🛠️ Toolbox
 
