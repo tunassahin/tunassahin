@@ -5,6 +5,8 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 
 🌐 [tunasahin.com](https://tunasahin.com) · 🧰 [Work with me](https://tunasahin.com/work-with-me/) · ✍️ [Blog](https://tunasahin.com/blog/) · 📱 [MechCalc](https://tunasahin.com/mechcalc/)
 
+🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/). Each one runs the project's own code, checked against the Python version.
+
 ### 🔧 What I work on
 
 - **Engineering simulation** — CFD and finite element analysis, built from first principles and validated against published benchmarks
