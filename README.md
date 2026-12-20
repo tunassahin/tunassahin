@@ -43,6 +43,7 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 | Project | What it shows |
 |---|---|
 | [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure |
+| [**eval-board**](https://github.com/tunassahin/eval-board) | The benchmark as a small multi-user web service: accounts, hashed API keys, JSON API, graded reports that never leak answers, and a leaderboard. FastAPI + PostgreSQL + Docker, 27 tests in CI on SQLite and PostgreSQL |
 | [**airfoil-panel-method**](https://github.com/tunassahin/airfoil-panel-method) | 2D airfoil aerodynamics from scratch: linear vortex panel method + integral boundary layer (Thwaites, Michel, Head, Squire–Young). Lift within 0.02 % of an exact Kármán–Trefftz solution; NACA 0012 drag within 7 % of wind-tunnel data |
 | [**fatigue-life**](https://github.com/tunassahin/fatigue-life) | High-cycle fatigue for steel parts: Marin factors, notch sensitivity, Goodman / Gerber / ASME-elliptic / Soderberg, fatigue shaft sizing, rainflow counting (matches the ASTM E1049 example) and Miner's rule. Worked example: a static check says 16.6 mm, fatigue needs 25.9 mm |
 | [**natural-convection-cavity**](https://github.com/tunassahin/natural-convection-cavity) | Buoyancy-driven CFD from scratch (Navier–Stokes + energy, staggered grid, exact DCT pressure solve), validated against de Vahl Davis (1983) and Le Quéré (1991) up to Ra = 10⁷ — second-order grid convergence, extrapolated Nu within 0.04 % |
@@ -57,7 +58,7 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 
 ### 🛠️ Toolbox
 
-`SolidWorks` · `Fusion 360` · `MATLAB` · `Python (NumPy, numba, Matplotlib, pytest)` · `OpenFOAM` · `Swift / SwiftUI` · `Git & GitHub Actions` · `CNC` · `FDM 3D printing`
+`SolidWorks` · `Fusion 360` · `MATLAB` · `Python (NumPy, numba, Matplotlib, pytest)` · `OpenFOAM` · `Swift / SwiftUI` · `FastAPI` · `PostgreSQL` · `Docker` · `Git & GitHub Actions` · `CNC` · `FDM 3D printing`
 
 ### 📫 Open to
 
@@ -65,6 +66,7 @@ Freelance CAD / engineering work, simulation and technical-writing projects, and
 
 ### ✍️ Latest writing
 
+- [From a benchmark folder to a service: building Eval Board](https://tunasahin.com/blog/2026/12/eval-board/)
 - [16.6 mm or 25.9 mm? Why a shaft needs fatigue design](https://tunasahin.com/blog/2026/12/why-the-shaft-needs-to-be-thicker/)
 - [One set of formulas, three places: building MechCalc](https://tunasahin.com/blog/2026/12/mechcalc-one-set-of-formulas/)
 - [Lift is easy, drag is hard: an airfoil code from scratch](https://tunasahin.com/blog/2026/12/airfoil-panel-method/)
