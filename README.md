@@ -20,7 +20,7 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 Started as a writer of expert-level engineering tasks and rubrics for training and evaluating frontier AI models; promoted to **reviewer** with trusted status — auditing other experts' tasks for correctness, ambiguity, difficulty and grading robustness.
 
 **Mechanical Engineering Expert — Multimodal AI Evaluation** · *AfterQuery* · 2026 – present<br>
-Image-grounded evaluation of AI agents: deliberately corrupting engineering reference images and assessing whether the agent can diagnose and repair them, then solve the question from the visual reference instead of from memorised patterns. *(Open example of the method: [engineering-ai-evals](https://github.com/tunassahin/engineering-ai-evals).)*
+Writing and reviewing mechanical-engineering evaluation tasks for multimodal AI models, where the question depends on engineering figures as well as text.
 
 **RL Benchmark Task Author** · *Labelbox / Alignerr* · Jul – Aug 2026<br>
 Built CFD-based reinforcement-learning benchmark environments with automated, reference-data graders and CI validation gates.
