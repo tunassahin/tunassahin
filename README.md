@@ -58,7 +58,7 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 | [**mechcalc**](https://github.com/tunassahin/mechcalc) 📱 | Machine-design calculator as a native SwiftUI iPhone app (submitted to the App Store) and an offline web app: bolt torque, shaft diameter, beam deflection, heat-sink fin spacing. [Open the web version →](https://tunasahin.com/mechcalc/) |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
 | [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that estimates an FDM print straight from an STL — mesh volume, filament mass and print time |
-| [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open or crossing outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. Own DXF reader, exact arc geometry, 31 tests |
+| [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open or crossing outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. Own DXF reader with splines, ellipses and nested blocks, exact arc geometry, 55 tests |
 | [**tolerance-stack**](https://github.com/tunassahin/tolerance-stack) | Tolerance stack-ups: worst case, RSS, statistical (Cp, mean shift, non-normal parts) and seeded Monte Carlo, plus allocation by ISO 286 grades. 45 tests |
 | [**gcode-check**](https://github.com/tunassahin/gcode-check) | Reads G-code like a controller, flags mistakes (missing feed, bad arcs, rapids in material, out of travel) and times it with a Grbl-style acceleration planner. 31 tests |
 | [**shop-scheduler**](https://github.com/tunassahin/shop-scheduler) | Job-shop scheduling: 8 dispatching rules and tabu search for makespan or tardiness, checked against optima proven by OR-Tools CP-SAT. 169 tests |
@@ -76,6 +76,9 @@ Freelance CAD / engineering work, simulation and technical-writing projects, and
 
 ### ✍️ Latest writing
 
+- [Why the textbook reorder point misses its own target](https://tunasahin.com/blog/2026/12/reorder-point-misses-its-target/)
+- [0.19 mm or 84 mm: what a robot arm loses when it doesn't know its payload](https://tunasahin.com/blog/2026/12/robot-arm-wrong-payload/)
+- [A quarter less steel: nesting sheet parts with very long integers](https://tunasahin.com/blog/2026/12/nesting-with-big-integers/)
 - [There is no best dispatching rule: scheduling one day in a machine shop](https://tunasahin.com/blog/2026/12/no-best-dispatching-rule/)
 - [From a benchmark folder to a service: building Eval Board](https://tunasahin.com/blog/2026/12/eval-board/)
 - [16.6 mm or 25.9 mm? Why a shaft needs fatigue design](https://tunasahin.com/blog/2026/12/why-the-shaft-needs-to-be-thicker/)
