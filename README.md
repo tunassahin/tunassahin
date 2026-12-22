@@ -73,6 +73,7 @@ Freelance CAD / engineering work, simulation and technical-writing projects, and
 
 ### ✍️ Latest writing
 
+- [There is no best dispatching rule: scheduling one day in a machine shop](https://tunasahin.com/blog/2026/12/no-best-dispatching-rule/)
 - [From a benchmark folder to a service: building Eval Board](https://tunasahin.com/blog/2026/12/eval-board/)
 - [16.6 mm or 25.9 mm? Why a shaft needs fatigue design](https://tunasahin.com/blog/2026/12/why-the-shaft-needs-to-be-thicker/)
 - [One set of formulas, three places: building MechCalc](https://tunasahin.com/blog/2026/12/mechcalc-one-set-of-formulas/)
