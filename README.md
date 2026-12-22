@@ -5,7 +5,7 @@ I'm a hands-on engineer: I've spent years turning designs into real parts — CA
 
 🌐 [tunasahin.com](https://tunasahin.com) · 🧰 [Work with me](https://tunasahin.com/work-with-me/) · ✍️ [Blog](https://tunasahin.com/blog/) · 📱 [MechCalc](https://tunasahin.com/mechcalc/)
 
-🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/) · [DXF check](https://tunasahin.com/projects/dxf-check/) · [tolerance stack-up](https://tunasahin.com/projects/tolerance-stack/) · [G-code check](https://tunasahin.com/projects/gcode-check/) · [shop scheduler](https://tunasahin.com/projects/shop-scheduler/). Each one runs the project's own code, checked against the Python version.
+🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/) · [DXF check](https://tunasahin.com/projects/dxf-check/) · [tolerance stack-up](https://tunasahin.com/projects/tolerance-stack/) · [G-code check](https://tunasahin.com/projects/gcode-check/) · [shop scheduler](https://tunasahin.com/projects/shop-scheduler/) · [robot arm](https://tunasahin.com/projects/robot-arm-control/) · [sheet nesting](https://tunasahin.com/projects/sheet-nest/) · [stock policy](https://tunasahin.com/projects/stock-policy/). Each one runs the project's own code, checked against the Python version.
 
 ### 🔧 What I work on
 
@@ -62,6 +62,9 @@ Designing and printing my own parts and STL models — from CAD to slicing, prin
 | [**tolerance-stack**](https://github.com/tunassahin/tolerance-stack) | Tolerance stack-ups: worst case, RSS, statistical (Cp, mean shift, non-normal parts) and seeded Monte Carlo, plus allocation by ISO 286 grades. 45 tests |
 | [**gcode-check**](https://github.com/tunassahin/gcode-check) | Reads G-code like a controller, flags mistakes (missing feed, bad arcs, rapids in material, out of travel) and times it with a Grbl-style acceleration planner. 31 tests |
 | [**shop-scheduler**](https://github.com/tunassahin/shop-scheduler) | Job-shop scheduling: 8 dispatching rules and tabu search for makespan or tardiness, checked against optima proven by OR-Tools CP-SAT. 169 tests |
+| [**robot-arm-control**](https://github.com/tunassahin/robot-arm-control) | Two-link robot arm from scratch: kinematics, Lagrangian dynamics, five controllers from PID to computed torque, and what a wrong payload does to them. 28 tests |
+| [**sheet-nest**](https://github.com/tunassahin/sheet-nest) | True-shape nesting of DXF parts on a bit grid, openings included, compared with published benchmarks and checked with exact distances. 20 tests |
+| [**stock-policy**](https://github.com/tunassahin/stock-policy) | When to reorder and how much: EOQ, fill-rate reorder points and the exact (s, S) optimum, with a simulation that shows where the textbook misses its target. 134 tests |
 
 ### 🛠️ Toolbox
 
