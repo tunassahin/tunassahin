@@ -1,80 +1,72 @@
-## Hi, I'm Tuna 👋
+## Hi, I'm Tuna
 
-**Mechanical engineering student at Politecnico di Torino**, also studying **Business Management at Università di Torino**.
-I'm a hands-on engineer: I've spent years turning designs into real parts — CAD to CNC and 3D printing in our family workshop, robots for FRC / VEX / FLL / Robotex, and now engineering simulation and evaluation tasks for AI training.
+I study mechanical engineering at Politecnico di Torino and business management at Università di Torino. I grew up between our family workshop, where we take parts from CAD to CNC and 3D print, and robotics competitions (FRC, VEX, FLL, Robotex). Now I also write and review the engineering problems that AI models are trained and tested on.
 
-🌐 [tunasahin.com](https://tunasahin.com) · 🧰 [Work with me](https://tunasahin.com/work-with-me/) · ✍️ [Blog](https://tunasahin.com/blog/) · 📱 [MechCalc](https://tunasahin.com/mechcalc/)
+[tunasahin.com](https://tunasahin.com) · [Work with me](https://tunasahin.com/work-with-me/) · [Blog](https://tunasahin.com/blog/) · [MechCalc](https://tunasahin.com/mechcalc/)
 
-🧮 **Try them in the browser:** [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/) · [DXF check](https://tunasahin.com/projects/dxf-check/) · [tolerance stack-up](https://tunasahin.com/projects/tolerance-stack/) · [G-code check](https://tunasahin.com/projects/gcode-check/) · [shop scheduler](https://tunasahin.com/projects/shop-scheduler/) · [robot arm](https://tunasahin.com/projects/robot-arm-control/) · [sheet nesting](https://tunasahin.com/projects/sheet-nest/) · [stock policy](https://tunasahin.com/projects/stock-policy/). Each one runs the project's own code, checked against the Python version.
+Twelve of the projects run in the browser: [column buckling](https://tunasahin.com/projects/column-buckling/) · [shaft fatigue](https://tunasahin.com/projects/fatigue-life/) · [airfoil](https://tunasahin.com/projects/airfoil-panel-method/) · [beam FEM](https://tunasahin.com/projects/beam-fem/) · [STL print estimate](https://tunasahin.com/projects/stl-print-cost/) · [DXF check](https://tunasahin.com/projects/dxf-check/) · [tolerance stack-up](https://tunasahin.com/projects/tolerance-stack/) · [G-code check](https://tunasahin.com/projects/gcode-check/) · [shop scheduler](https://tunasahin.com/projects/shop-scheduler/) · [robot arm](https://tunasahin.com/projects/robot-arm-control/) · [sheet nesting](https://tunasahin.com/projects/sheet-nest/) · [stock policy](https://tunasahin.com/projects/stock-policy/). They are JavaScript ports, checked against the Python versions.
 
-### 🔧 What I work on
+### Experience
 
-- **Engineering simulation** — CFD and finite element analysis, built from first principles and validated against published benchmarks
-- **AI training & evaluation** — designing and reviewing engineering-focused RL benchmark tasks for frontier AI models (CFD, mechanics, numerical methods)
-- **Design → manufacturing** — SolidWorks modelling, CNC machining and FDM 3D printing; I also design and print my own parts and STL models
-- **Robotics** — four competition programs in high school (FRC, VEX, FLL, Robotex)
+**AI training, reviewer** · *Mercor* · 2026 – present<br>
+I started by writing expert-level engineering tasks and rubrics, then became a reviewer with trusted status. I check other experts' tasks: is the answer right, is the question clear, is it hard enough, and does the rubric grade it fairly.
 
-### 💼 Experience
+**Mechanical engineering expert** · *AfterQuery* · 2026 – present<br>
+I write and review mechanical engineering tasks for multimodal AI models, where the answer depends on a figure as well as the text.
 
-**AI Training — Reviewer** · *Mercor* · 2026 – present<br>
-Started as a writer of expert-level engineering tasks and rubrics for training and evaluating frontier AI models; promoted to **reviewer** with trusted status — auditing other experts' tasks for correctness, ambiguity, difficulty and grading robustness.
+**RL benchmark task author** · *Labelbox / Alignerr* · Jul – Aug 2026<br>
+I built CFD benchmark environments for reinforcement learning, graded automatically against reference data and validated in CI.
 
-**Mechanical Engineering Expert — Multimodal AI Evaluation** · *AfterQuery* · 2026 – present<br>
-Writing and reviewing mechanical-engineering evaluation tasks for multimodal AI models, where the question depends on engineering figures as well as text.
+**Design & manufacturing** · *Family workshop* · ongoing<br>
+Jobs from the design to the finished part: SolidWorks, CNC machining and 3D printing.
 
-**RL Benchmark Task Author** · *Labelbox / Alignerr* · Jul – Aug 2026<br>
-Built CFD-based reinforcement-learning benchmark environments with automated, reference-data graders and CI validation gates.
+**Freelance CAD & engineering** · *Self-employed, Italy* · Dec 2026 – present<br>
+CAD models, technical drawings and engineering calculations. [What I can help with →](https://tunasahin.com/work-with-me/)
 
-**Design & Manufacturing** · *Family workshop* · ongoing<br>
-Design-to-part jobs: SolidWorks modelling, CNC machining and 3D printing.
+**3D design & printing** · *Own projects* · Feb 2026 – present<br>
+I design and print my own parts and STL models, from CAD to slicing and testing.
 
-**Freelance CAD & Engineering** · *Self-employed, Italy* · Dec 2026 – present<br>
-Available as a registered freelancer in Italy for CAD modelling, technical drawings and engineering calculations. [What I can help with →](https://tunasahin.com/work-with-me/)
+### Certifications
 
-**3D Design & Printing** · *Own projects* · Feb 2026 – present<br>
-Designing and printing my own parts and STL models — from CAD to slicing, print settings and testing.
+- Mercor: Introduction to Agents, Mastering Model Mechanics, Building Better AI with Human Expertise, Shaping Safe and Aligned AI
+- Anthropic Academy: Claude 101, Claude Code 101, AI Fluency: Framework & Foundations
+- Hugging Face: AI Agents Course (Unit 1: Fundamentals of Agents), LLM Course (Ch. 1 Fundamentals of LLMs, Ch. 3 Fine-tuning Language Models)
 
-### 🎓 Certifications
+### Projects
 
-- **Mercor** — Introduction to Agents · Mastering Model Mechanics · Building Better AI with Human Expertise · Shaping Safe and Aligned AI
-- **Anthropic Academy** — Claude 101 · Claude Code 101 · AI Fluency: Framework & Foundations
-- **Hugging Face** — AI Agents Course (Unit 1: Fundamentals of Agents) · LLM Course (Ch. 1 Fundamentals of LLMs, Ch. 3 Fine-tuning Language Models)
-
-### 📌 Featured projects
-
-| Project | What it shows |
+| Project | What it does |
 |---|---|
-| [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Open, verifiable ME benchmark for AI models — rubric-graded text tasks + image tasks with controlled perturbations that expose models not reading the figure. SketchBench generates them at any size, with perturbed and distractor variants and a model runner. First result: Gemini 3.5 Flash-Lite solves 297 of 300. [Play against it](https://tunasahin.com/play/) |
-| [**eval-board**](https://github.com/tunassahin/eval-board) | The benchmark as a small multi-user web service: accounts, hashed API keys, JSON API, graded reports that never leak answers, leaderboards, team workspaces with private benchmarks, and a task review flow where every answer is checked by the author's own calculation and approved by a second person. FastAPI + PostgreSQL + Docker, 88 tests in CI on SQLite and PostgreSQL. [Live demo →](https://eval-board.onrender.com) |
-| [**airfoil-panel-method**](https://github.com/tunassahin/airfoil-panel-method) | 2D airfoil aerodynamics from scratch: linear vortex panel method + integral boundary layer (Thwaites, Michel, Head, Squire–Young). Lift within 0.02 % of an exact Kármán–Trefftz solution; NACA 0012 drag within 7 % of wind-tunnel data |
-| [**fatigue-life**](https://github.com/tunassahin/fatigue-life) | High-cycle fatigue for steel parts: Marin factors, notch sensitivity, Goodman / Gerber / ASME-elliptic / Soderberg, fatigue shaft sizing, rainflow counting (matches the ASTM E1049 example) and Miner's rule. Worked example: a static check says 16.6 mm, fatigue needs 25.9 mm |
-| [**column-buckling**](https://github.com/tunassahin/column-buckling) | Euler, Johnson's parabola and the secant formula for real columns, checked by a finite-element eigenvalue solver (Hermite elements + geometric stiffness, h⁴ convergence). Worked example: a 2 mm load offset takes 11 % of a push rod's capacity |
-| [**natural-convection-cavity**](https://github.com/tunassahin/natural-convection-cavity) | Buoyancy-driven CFD from scratch (Navier–Stokes + energy, staggered grid, exact DCT pressure solve), validated against de Vahl Davis (1983) and Le Quéré (1991) up to Ra = 10⁷ — second-order grid convergence, extrapolated Nu within 0.04 % |
-| [**printed-beam-topology**](https://github.com/tunassahin/printed-beam-topology) | Predict → print → test: four equal-mass beams (solid, Vierendeel, Warren truss, SIMP topology-optimised) analysed with a from-scratch Q4 FEM; STL files and the plan for a three-point bending test included, measurements to come |
+| [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Tests whether AI models read an engineering drawing or guess. Every beam drawing has a twin with one load changed. SketchBench generates hundreds of them and runs a model on them. First result: Gemini 3.5 Flash-Lite solves 297 of 300. [Play against it](https://tunasahin.com/play/) |
+| [**eval-board**](https://github.com/tunassahin/eval-board) | The benchmark as a web service. You submit a model's answers and get a graded report that never shows the right ones. Teams can keep private benchmarks and review each other's tasks. FastAPI, PostgreSQL, Docker, 88 tests. [Live demo →](https://eval-board.onrender.com) |
+| [**airfoil-panel-method**](https://github.com/tunassahin/airfoil-panel-method) | Lift and drag of a wing section with a vortex panel method and a boundary layer. Lift is within 0.02 % of an exact Kármán–Trefftz solution, NACA 0012 drag within 7 % of wind-tunnel data |
+| [**fatigue-life**](https://github.com/tunassahin/fatigue-life) | High-cycle fatigue for steel parts, from the endurance limit to rainflow counting and Miner's rule. In the example a static check says 16.6 mm and fatigue needs 25.9 mm |
+| [**column-buckling**](https://github.com/tunassahin/column-buckling) | Euler, Johnson's parabola and the secant formula, checked by a finite-element eigenvalue solver. In the example a load 2 mm off centre takes 11 % of a push rod's capacity |
+| [**natural-convection-cavity**](https://github.com/tunassahin/natural-convection-cavity) | Air between a hot and a cold wall, with my own Navier–Stokes and energy solver. The extrapolated Nusselt number is within 0.04 % of Le Quéré (1991) at Ra = 10⁷ |
+| [**printed-beam-topology**](https://github.com/tunassahin/printed-beam-topology) | Four beams of equal mass (solid, Vierendeel, Warren truss, topology-optimised), a FEM prediction for each and STL files to print. The bending test isn't done yet |
 | [**beam-fem**](https://github.com/tunassahin/beam-fem) | 1D finite element solver (Hermite beam elements) verified against closed-form solutions for 7 load/support cases |
-| [**heat-sink-cfd**](https://github.com/tunassahin/heat-sink-cfd) | CFD design study: optimum fin spacing for plate-fin heat sinks from a validated developing-flow solver (f·Re = 96, Nu = 7.54) |
-| [**cylinder-vortex-shedding**](https://github.com/tunassahin/cylinder-vortex-shedding) | Lattice Boltzmann CFD (D2Q9, numba) for unsteady flow past a cylinder — Strouhal number inside the Schäfer & Turek (1996) benchmark range |
-| [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver (projection method) validated against Ghia et al. (1982) — within 0.017 U on a 65×65 grid |
-| [**mechcalc**](https://github.com/tunassahin/mechcalc) 📱 | Machine-design calculator as a native SwiftUI iPhone app (submitted to the App Store) and an offline web app: bolt torque, shaft diameter, beam deflection, heat-sink fin spacing. [Open the web version →](https://tunasahin.com/mechcalc/) |
+| [**heat-sink-cfd**](https://github.com/tunassahin/heat-sink-cfd) | How far apart heat-sink fins should be, from my own CFD solver for the flow between two of them |
+| [**cylinder-vortex-shedding**](https://github.com/tunassahin/cylinder-vortex-shedding) | Lattice Boltzmann CFD for the vortices behind a cylinder. The shedding frequency is inside the Schäfer & Turek (1996) range |
+| [**lid-driven-cavity-cfd**](https://github.com/tunassahin/lid-driven-cavity-cfd) | 2D Navier–Stokes solver, within 0.017 U of Ghia et al. (1982) on a 65×65 grid |
+| [**mechcalc**](https://github.com/tunassahin/mechcalc) | Machine-design calculator as a native SwiftUI iPhone app (submitted to the App Store) and an offline web app: bolt torque, shaft diameter, beam deflection, heat-sink fin spacing. [Open the web version →](https://tunasahin.com/mechcalc/) |
 | [**machine-design-calcs**](https://github.com/tunassahin/machine-design-calcs) | Tested Python library for shafts, bolted joints, spur gears and beam deflection (Shigley / ISO 898-1) |
-| [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | CLI that estimates an FDM print straight from an STL — mesh volume, filament mass and print time |
-| [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open or crossing outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. Own DXF reader with splines, ellipses and nested blocks, exact arc geometry, 55 tests |
+| [**stl-print-cost**](https://github.com/tunassahin/stl-print-cost) | Estimates filament and print time from an STL, before you open a slicer |
+| [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open or crossing outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. My own DXF reader, with splines, ellipses and nested blocks. 55 tests |
 | [**tolerance-stack**](https://github.com/tunassahin/tolerance-stack) | Tolerance stack-ups: worst case, RSS, statistical (Cp, mean shift, non-normal parts) and seeded Monte Carlo, plus allocation by ISO 286 grades. 45 tests |
-| [**gcode-check**](https://github.com/tunassahin/gcode-check) | Reads G-code like a controller, flags mistakes (missing feed, bad arcs, rapids in material, out of travel) and times it with a Grbl-style acceleration planner. 31 tests |
+| [**gcode-check**](https://github.com/tunassahin/gcode-check) | Finds mistakes in G-code (missing feed, bad arcs, rapids in material, out of travel) and times it with acceleration included. 31 tests |
 | [**shop-scheduler**](https://github.com/tunassahin/shop-scheduler) | Job-shop scheduling: 8 dispatching rules and tabu search for makespan or tardiness, checked against optima proven by OR-Tools CP-SAT. 169 tests |
-| [**robot-arm-control**](https://github.com/tunassahin/robot-arm-control) | Two-link robot arm from scratch: kinematics, Lagrangian dynamics, five controllers from PID to computed torque, and what a wrong payload does to them. 28 tests |
-| [**sheet-nest**](https://github.com/tunassahin/sheet-nest) | True-shape nesting of DXF parts on a bit grid, openings included, compared with published benchmarks and checked with exact distances. 20 tests |
+| [**robot-arm-control**](https://github.com/tunassahin/robot-arm-control) | A simulated two-link robot arm with five controllers, and what happens when they don't know the payload. 28 tests |
+| [**sheet-nest**](https://github.com/tunassahin/sheet-nest) | Nests DXF parts by their real shape, openings included. 7 to 13 % longer than the best known results on most published sets. 20 tests |
 | [**stock-policy**](https://github.com/tunassahin/stock-policy) | When to reorder and how much: EOQ, fill-rate reorder points and the exact (s, S) optimum, with a simulation that shows where the textbook misses its target. 134 tests |
 
-### 🛠️ Toolbox
+### Toolbox
 
 `SolidWorks` · `Fusion 360` · `MATLAB` · `Python (NumPy, numba, Matplotlib, pytest)` · `OpenFOAM` · `Swift / SwiftUI` · `FastAPI` · `PostgreSQL` · `Docker` · `Git & GitHub Actions` · `CNC` · `FDM 3D printing`
 
-### 📫 Open to
+### Open to
 
-Freelance CAD / engineering work, simulation and technical-writing projects, and AI-training roles that need real engineering judgement. See [what I can help with](https://tunasahin.com/work-with-me/) or email **contact@tunasahin.com**.
+Freelance CAD and engineering work, simulation and technical-writing projects, and AI-training roles. See [what I can help with](https://tunasahin.com/work-with-me/) or email contact@tunasahin.com.
 
-### ✍️ Latest writing
+### Latest writing
 
 - [Why the textbook reorder point misses its own target](https://tunasahin.com/blog/2026/12/reorder-point-misses-its-target/)
 - [0.19 mm or 84 mm: what a robot arm loses when it doesn't know its payload](https://tunasahin.com/blog/2026/12/robot-arm-wrong-payload/)
