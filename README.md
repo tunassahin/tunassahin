@@ -38,7 +38,7 @@ I design and print my own parts and STL models, from CAD to slicing and testing.
 |---|---|
 | [**engineering-ai-evals**](https://github.com/tunassahin/engineering-ai-evals) | Tests whether AI models read an engineering drawing or guess. Every beam drawing has a twin with one load changed. SketchBench generates hundreds of them and runs a model on them. First results: Gemini 3.5 Flash-Lite solves 296 of 300 beams, and 122 of 160 harder ones. [Play against it](https://tunasahin.com/play/) |
 | [**eval-board**](https://github.com/tunassahin/eval-board) | The benchmark as a web service. You submit a model's answers and get a graded report that never shows the right ones. Teams can keep private benchmarks and review each other's tasks. FastAPI, PostgreSQL, Docker, 89 tests. [Live demo →](https://eval-board.onrender.com) |
-| [**go-no-go**](https://tunasahin.com/projects/go-no-go/) | Checks the tolerance of a question like a go/no-go gauge: every right answer has to fit, no wrong one may. It found a wrong answer that my own benchmark had counted as right. 62 tests |
+| [**go-no-go**](https://github.com/tunassahin/go-no-go) | Checks the tolerance of a question like a go/no-go gauge: every right answer has to fit, no wrong one may. It found a wrong answer that my own benchmark had counted as right. 62 tests |
 | [**grader-check**](https://github.com/tunassahin/grader-check) | 650 replies that test the program behind a benchmark score. All seven common graders I tried accept 87.97 kN·m for 87.97 N·m; the one in the repo reads units. 93 tests |
 | [**airfoil-panel-method**](https://github.com/tunassahin/airfoil-panel-method) | Lift and drag of a wing section with a vortex panel method and a boundary layer. Lift is within 0.02 % of an exact Kármán–Trefftz solution, NACA 0012 drag within 7 % of wind-tunnel data |
 | [**fatigue-life**](https://github.com/tunassahin/fatigue-life) | High-cycle fatigue for steel parts, from the endurance limit to rainflow counting and Miner's rule. In the example a static check says 16.6 mm and fatigue needs 25.9 mm |
@@ -70,6 +70,7 @@ Freelance CAD and engineering work, simulation and technical-writing projects, a
 
 ### Latest writing
 
+- [It read the drawing right, then answered something else](https://tunasahin.com/blog/2026/12/almost-symmetrical/)
 - [Why the textbook reorder point misses its own target](https://tunasahin.com/blog/2026/12/reorder-point-misses-its-target/)
 - [0.19 mm or 84 mm: what a robot arm loses when it doesn't know its payload](https://tunasahin.com/blog/2026/12/robot-arm-wrong-payload/)
 - [A quarter less steel: nesting sheet parts with very long integers](https://tunasahin.com/blog/2026/12/nesting-with-big-integers/)
