@@ -29,7 +29,7 @@ I design and print my own parts and STL models, from CAD to slicing and testing.
 ### Certifications
 
 - Mercor: Introduction to Agents, Mastering Model Mechanics, Building Better AI with Human Expertise, Shaping Safe and Aligned AI
-- Anthropic Academy: Claude 101, Claude Code 101, AI Fluency: Framework & Foundations
+- Claude Academy: Building with the Claude API, Tool use with the Messages API, Build an MCP server, Model Context Protocol: Advanced topics, Claude Code in action, AI capabilities and limitations
 - Hugging Face: AI Agents Course (Unit 1: Fundamentals of Agents), LLM Course (Ch. 1 Fundamentals of LLMs, Ch. 3 Fine-tuning Language Models)
 
 ### Projects
