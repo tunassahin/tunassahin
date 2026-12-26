@@ -55,10 +55,10 @@ I design and print my own parts and STL models, from CAD to slicing and testing.
 | [**dxf-check**](https://github.com/tunassahin/dxf-check) | Checks a 2D DXF before laser or CNC cutting: open or crossing outlines, lines drawn twice, holes and webs too small for the sheet, cutting order and time. My own DXF reader, with splines, ellipses and nested blocks. `pip install dxfcheck`, and it works from Claude. 83 tests |
 | [**tolerance-stack**](https://github.com/tunassahin/tolerance-stack) | Tolerance stack-ups: worst case, RSS, statistical (Cp, mean shift, non-normal parts) and seeded Monte Carlo, plus allocation by ISO 286 grades. 45 tests |
 | [**gcode-check**](https://github.com/tunassahin/gcode-check) | Finds mistakes in G-code (missing feed, bad arcs, rapids in material, out of travel) and times it with acceleration included. 33 tests |
-| [**shop-scheduler**](https://github.com/tunassahin/shop-scheduler) | Job-shop scheduling: 8 dispatching rules and tabu search for makespan or tardiness, checked against optima proven by OR-Tools CP-SAT. 169 tests |
+| [**shop-scheduler**](https://github.com/tunassahin/shop-scheduler) | Job-shop scheduling: 8 dispatching rules and tabu search for makespan or tardiness, checked against optima proven by OR-Tools CP-SAT. 179 tests |
 | [**robot-arm-control**](https://github.com/tunassahin/robot-arm-control) | A simulated two-link robot arm with five controllers, and what happens when they don't know the payload. 28 tests |
 | [**sheet-nest**](https://github.com/tunassahin/sheet-nest) | Nests DXF parts by their real shape, openings included. 7 to 13 % longer than the best known results on most published sets. 20 tests |
-| [**stock-policy**](https://github.com/tunassahin/stock-policy) | When to reorder and how much: EOQ, fill-rate reorder points and the exact (s, S) optimum, with a simulation that shows where the textbook misses its target. 134 tests |
+| [**stock-policy**](https://github.com/tunassahin/stock-policy) | When to reorder and how much: EOQ, fill-rate reorder points and the exact (s, S) optimum, with a simulation that shows where the textbook misses its target. 140 tests |
 
 ### Toolbox
 
